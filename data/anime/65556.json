@@ -1,0 +1,53 @@
+{
+  "id": 65556,
+  "title": "Mao Tian Mao De",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1923/161393.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1923/161393l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Full of Cats",
+    "ja": "猫天猫地"
+  },
+  "start_date": "2011-05-25",
+  "end_date": "2011-05-25",
+  "synopsis": " The story is about a school which full of cats. All of the students and teachers are different kind of cats. They have a lot of funny stories to tell.\n\n(Source: Wolf Smoke Studio)",
+  "rank": 19003,
+  "popularity": 30817,
+  "num_list_users": 26,
+  "num_scoring_users": 11,
+  "nsfw": "white",
+  "created_at": "2026-11-26T11:50:00+00:00",
+  "updated_at": "2026-11-27T10:31:43+00:00",
+  "media_type": "ona",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 51,
+      "name": "Anthropomorphic"
+    },
+    {
+      "id": 4,
+      "name": "Comedy"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2011,
+    "season": "spring"
+  },
+  "source": "original",
+  "average_episode_duration": 247,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 1970,
+      "name": "Wolf Smoke Studio"
+    }
+  ]
+}

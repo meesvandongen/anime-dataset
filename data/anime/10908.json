@@ -17,9 +17,9 @@
   "start_date": "2011-08-26",
   "end_date": "2011-12-22",
   "synopsis": "Second season of Kakko Kawaii Sengen! ",
-  "mean": 5.52,
-  "rank": 13470,
-  "popularity": 15070,
+  "mean": 5.53,
+  "rank": 13446,
+  "popularity": 15080,
   "num_list_users": 1165,
   "num_scoring_users": 341,
   "nsfw": "white",
@@ -45,5 +45,10 @@
   "source": "manga",
   "average_episode_duration": 224,
   "rating": "pg_13",
-  "studios": []
+  "studios": [
+    {
+      "id": 400,
+      "name": "Gathering"
+    }
+  ]
 }

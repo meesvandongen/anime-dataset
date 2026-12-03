@@ -15,9 +15,9 @@
   "start_date": "2011-12-16",
   "end_date": "2012-03-23",
   "synopsis": "Specials included in Kakko Kawaii Sengen! DVDs.",
-  "mean": 5.25,
-  "rank": 14259,
-  "popularity": 18180,
+  "mean": 5.26,
+  "rank": 14257,
+  "popularity": 18197,
   "num_list_users": 589,
   "num_scoring_users": 159,
   "nsfw": "white",
@@ -43,5 +43,10 @@
   "source": "manga",
   "average_episode_duration": 180,
   "rating": "pg_13",
-  "studios": []
+  "studios": [
+    {
+      "id": 400,
+      "name": "Gathering"
+    }
+  ]
 }
