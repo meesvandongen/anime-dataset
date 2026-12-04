@@ -2,8 +2,8 @@
   "id": 60230,
   "title": "Kidou Senshi Gundam SEED Freedom Zero",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1255/160461.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1255/160461l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1153/161421.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1153/161421l.jpg"
   },
   "alternative_titles": {
     "synonyms": [],
@@ -13,12 +13,12 @@
   "start_date": "2027-01-15",
   "end_date": "2027-01-15",
   "synopsis": "Prequel project for Kidou Senshi Gundam SEED Freedom.",
-  "popularity": 10692,
-  "num_list_users": 3823,
+  "popularity": 10655,
+  "num_list_users": 3881,
   "num_scoring_users": 0,
   "nsfw": "white",
   "created_at": "2024-11-01T23:00:21+00:00",
-  "updated_at": "2026-10-08T22:48:17+00:00",
+  "updated_at": "2026-11-29T08:14:57+00:00",
   "media_type": "movie",
   "status": "not_yet_aired",
   "genres": [
@@ -51,5 +51,10 @@
   "source": "original",
   "average_episode_duration": 0,
   "rating": "r",
-  "studios": []
+  "studios": [
+    {
+      "id": 14,
+      "name": "Sunrise"
+    }
+  ]
 }

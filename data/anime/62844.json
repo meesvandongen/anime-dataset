@@ -2,8 +2,8 @@
   "id": 62844,
   "title": "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1751/160650.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1751/160650l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1751/160650.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/1751/160650l.webp"
   },
   "alternative_titles": {
     "synonyms": [],
@@ -13,9 +13,9 @@
   "start_date": "2026-12-11",
   "end_date": "2026-12-11",
   "synopsis": "Original Kusuriya no Hitorigoto movie.",
-  "popularity": 3068,
-  "num_list_users": 70748,
-  "num_scoring_users": 1,
+  "popularity": 3058,
+  "num_list_users": 71180,
+  "num_scoring_users": 2,
   "nsfw": "white",
   "created_at": "2025-10-22T15:22:43+00:00",
   "updated_at": "2026-08-16T15:25:22+00:00",
@@ -48,6 +48,10 @@
   "average_episode_duration": 0,
   "rating": "pg_13",
   "studios": [
+    {
+      "id": 28,
+      "name": "OLM"
+    },
     {
       "id": 2705,
       "name": "TOHO animation STUDIO"

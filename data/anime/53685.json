@@ -2,19 +2,22 @@
   "id": 53685,
   "title": "AOTU Xueyuan",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1507/131481.webp",
-    "large": "https://cdn.myanimelist.net/images/anime/1507/131481l.webp"
+    "medium": "https://cdn.myanimelist.net/images/anime/1507/131481.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1507/131481l.jpg"
   },
   "alternative_titles": {
-    "synonyms": [],
+    "synonyms": [
+      "AOTU Campus",
+      "AOTU Academy"
+    ],
     "en": "",
     "ja": "凹凸学园"
   },
   "start_date": "2019-08-01",
   "end_date": "2019-11-17",
   "synopsis": "",
-  "rank": 15570,
-  "popularity": 23556,
+  "rank": 15577,
+  "popularity": 23580,
   "num_list_users": 227,
   "num_scoring_users": 49,
   "nsfw": "white",

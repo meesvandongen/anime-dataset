@@ -1,0 +1,48 @@
+{
+  "id": 65612,
+  "title": "Owattanuki",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1292/161487.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1292/161487l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "おわっタヌキ"
+  },
+  "start_date": "2026-09-28",
+  "synopsis": "A short animated series about a raccoon who can't seem to get things to go right, and a fox who watches over him!\n\n(Source: d Anime Store, translated)",
+  "rank": 19880,
+  "popularity": 30853,
+  "num_list_users": 14,
+  "num_scoring_users": 1,
+  "nsfw": "white",
+  "created_at": "2026-12-03T02:40:38+00:00",
+  "updated_at": "2026-12-03T02:40:38+00:00",
+  "media_type": "ona",
+  "status": "currently_airing",
+  "genres": [
+    {
+      "id": 51,
+      "name": "Anthropomorphic"
+    },
+    {
+      "id": 4,
+      "name": "Comedy"
+    }
+  ],
+  "num_episodes": 0,
+  "start_season": {
+    "year": 2026,
+    "season": "summer"
+  },
+  "source": "original",
+  "average_episode_duration": 65,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 1762,
+      "name": "Piso Studio"
+    }
+  ]
+}
