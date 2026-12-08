@@ -14,13 +14,13 @@
   "end_date": "1988-12-27",
   "synopsis": "An end-of-year special, aired between episodes 84 and 85.",
   "mean": 6.18,
-  "rank": 10083,
-  "popularity": 17430,
-  "num_list_users": 676,
-  "num_scoring_users": 159,
+  "rank": 10092,
+  "popularity": 17394,
+  "num_list_users": 682,
+  "num_scoring_users": 160,
   "nsfw": "white",
   "created_at": "2010-12-11T12:47:15+00:00",
-  "updated_at": "2025-07-24T14:24:09+00:00",
+  "updated_at": "2026-12-03T06:50:34+00:00",
   "media_type": "tv_special",
   "status": "finished_airing",
   "genres": [
@@ -29,12 +29,12 @@
       "name": "Comedy"
     },
     {
-      "id": 31,
-      "name": "Super Power"
+      "id": 27,
+      "name": "Shounen"
     },
     {
-      "id": 37,
-      "name": "Supernatural"
+      "id": 31,
+      "name": "Super Power"
     }
   ],
   "num_episodes": 1,
