@@ -1,0 +1,50 @@
+{
+  "id": 65339,
+  "title": "Sono Kagaku wa, Subete ni Ai wo Tsunagu",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1289/160923.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1289/160923l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "That Chemistry Connects Love to Everything"
+    ],
+    "en": "",
+    "ja": "その化学は、すべてに愛をつなぐ"
+  },
+  "start_date": "2026-07-16",
+  "end_date": "2026-07-16",
+  "synopsis": "An animated brand movie created for the Japanese chemical materials company NAMICS.\n\nIn a near-future Niigata, an elderly man encounters a mysterious phenomenon. The resulting miracle raises a question: is it the work of chemistry, or the feelings that connect people?\n\n(Source: NAMICS, edited)",
+  "popularity": 30900,
+  "num_list_users": 22,
+  "num_scoring_users": 10,
+  "nsfw": "white",
+  "created_at": "2026-11-07T15:30:03+00:00",
+  "updated_at": "2026-12-06T14:58:51+00:00",
+  "media_type": "cm",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 24,
+      "name": "Sci-Fi"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "summer"
+  },
+  "source": "original",
+  "average_episode_duration": 164,
+  "rating": "g",
+  "studios": [
+    {
+      "id": 2754,
+      "name": "Contrail"
+    }
+  ]
+}

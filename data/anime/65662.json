@@ -1,0 +1,47 @@
+{
+  "id": 65662,
+  "title": "Project Moon 10th Anniversary Animation",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1589/161601.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1589/161601l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "프로젝트 문 10주년 애니메이션"
+  },
+  "start_date": "2026-11-15",
+  "end_date": "2026-11-15",
+  "synopsis": "Special animation for the 10th Anniversary of Project Moon and their games Lobotomy Corporation, Library of Ruina and Limbus Company.",
+  "popularity": 30593,
+  "num_list_users": 64,
+  "num_scoring_users": 28,
+  "nsfw": "white",
+  "created_at": "2026-12-07T20:30:58+00:00",
+  "updated_at": "2026-12-08T11:38:00+00:00",
+  "media_type": "pv",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 19,
+      "name": "Music"
+    },
+    {
+      "id": 6,
+      "name": "Mythology"
+    },
+    {
+      "id": 37,
+      "name": "Supernatural"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "source": "game",
+  "average_episode_duration": 180,
+  "rating": "r",
+  "studios": []
+}

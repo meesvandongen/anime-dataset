@@ -1,0 +1,48 @@
+{
+  "id": 65654,
+  "title": "Sparkle (2026)",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1470/161586.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1470/161586l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "SPARKLE"
+  },
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-01",
+  "synopsis": "Music video for the song Sparkle by Ionic Spark for Teamfight Tactics.",
+  "popularity": 30677,
+  "num_list_users": 55,
+  "num_scoring_users": 32,
+  "nsfw": "white",
+  "created_at": "2026-12-07T06:48:22+00:00",
+  "updated_at": "2026-12-07T09:42:58+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 60,
+      "name": "Idols (Female)"
+    },
+    {
+      "id": 19,
+      "name": "Music"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "source": "game",
+  "average_episode_duration": 158,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 569,
+      "name": "MAPPA"
+    }
+  ]
+}

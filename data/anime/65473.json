@@ -1,0 +1,44 @@
+{
+  "id": 65473,
+  "title": "Dessin#4",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1298/161224.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1298/161224l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "デッサン#4"
+  },
+  "start_date": "2026-05-28",
+  "end_date": "2026-05-28",
+  "synopsis": "Music video for the song Dessin#4 by Porno Graffitti, in which a robot raises a human girl.",
+  "popularity": 30889,
+  "num_list_users": 23,
+  "num_scoring_users": 10,
+  "nsfw": "gray",
+  "created_at": "2026-11-18T07:45:30+00:00",
+  "updated_at": "2026-12-06T14:06:14+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 19,
+      "name": "Music"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "spring"
+  },
+  "source": "original",
+  "average_episode_duration": 269,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 3073,
+      "name": "Yasuda Genshou Studio by Xenotoon"
+    }
+  ]
+}

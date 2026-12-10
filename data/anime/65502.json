@@ -1,0 +1,48 @@
+{
+  "id": 65502,
+  "title": "Yorunite",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1612/161280.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1612/161280l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "ヨルニテ"
+  },
+  "start_date": "2026-04-21",
+  "end_date": "2026-04-21",
+  "synopsis": "Music video for the song Yorunite by Misuzu Hataya (CV: Non Harusaki).",
+  "popularity": 30867,
+  "num_list_users": 27,
+  "num_scoring_users": 12,
+  "nsfw": "white",
+  "created_at": "2026-11-21T09:33:46+00:00",
+  "updated_at": "2026-12-06T10:48:11+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 60,
+      "name": "Idols (Female)"
+    },
+    {
+      "id": 19,
+      "name": "Music"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "spring"
+  },
+  "source": "game",
+  "average_episode_duration": 220,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 3434,
+      "name": "YYG NT Lab"
+    }
+  ]
+}

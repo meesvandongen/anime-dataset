@@ -1,0 +1,40 @@
+{
+  "id": 65469,
+  "title": "Akemashite Omedetou Gozaimasu!",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1986/161219.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1986/161219l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "あけましておめでとうございます！！"
+  },
+  "start_date": "2026-01-01",
+  "end_date": "2026-01-01",
+  "synopsis": "A band of round white creatures opens a New Year's concert with shamisen, tambourine and shakuhachi, until giant temple bells come down on the stage.",
+  "rank": 15500,
+  "popularity": 30868,
+  "num_list_users": 26,
+  "num_scoring_users": 11,
+  "nsfw": "white",
+  "created_at": "2026-11-18T06:58:32+00:00",
+  "updated_at": "2026-12-06T14:20:57+00:00",
+  "media_type": "ona",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 4,
+      "name": "Comedy"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "winter"
+  },
+  "source": "original",
+  "average_episode_duration": 76,
+  "rating": "pg_13",
+  "studios": []
+}
