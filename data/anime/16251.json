@@ -15,14 +15,14 @@
   "start_date": "1997-01-10",
   "end_date": "1997-01-10",
   "synopsis": "A mysterious object attacks and destroys any ship or submarine. Submarine 707 has the mission to search for that mysterious object, when summoned by a whale to follow it. The whale leads them to the world of Mu. But on their way they meet the mysterious object. They find out , it is Commander Red Silver, who had attacked the world of Mu to get Mu's magma sources. Submarine takes up the battle to defeat Red Silver and save Mu, and the world for that matter. \n\n(Source: ANN) ",
-  "mean": 5.62,
-  "rank": 13117,
-  "popularity": 14596,
-  "num_list_users": 1311,
-  "num_scoring_users": 430,
+  "mean": 5.61,
+  "rank": 13167,
+  "popularity": 14599,
+  "num_list_users": 1313,
+  "num_scoring_users": 432,
   "nsfw": "white",
   "created_at": "2012-11-11T09:49:27+00:00",
-  "updated_at": "2015-04-04T11:03:49+00:00",
+  "updated_at": "2026-12-12T22:58:04+00:00",
   "media_type": "ova",
   "status": "finished_airing",
   "genres": [
@@ -41,6 +41,10 @@
     {
       "id": 24,
       "name": "Sci-Fi"
+    },
+    {
+      "id": 27,
+      "name": "Shounen"
     }
   ],
   "num_episodes": 1,

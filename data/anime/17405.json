@@ -14,9 +14,9 @@
   "end_date": "2000-07-20",
   "synopsis": "Based on Kaidan Yotsuya (Classic Japanese ghost story).",
   "mean": 5.82,
-  "rank": 12115,
-  "popularity": 15160,
-  "num_list_users": 1150,
+  "rank": 12123,
+  "popularity": 15168,
+  "num_list_users": 1152,
   "num_scoring_users": 129,
   "nsfw": "white",
   "created_at": "2013-02-07T12:31:17+00:00",
@@ -34,6 +34,7 @@
     "year": 2000,
     "season": "summer"
   },
+  "source": "other",
   "average_episode_duration": 4200,
   "rating": "r+",
   "studios": []
