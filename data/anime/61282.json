@@ -2,22 +2,22 @@
   "id": 61282,
   "title": "Ore to Yuu-nii!",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1987/156076.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1987/156076l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1692/161676.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1692/161676l.jpg"
   },
   "alternative_titles": {
     "synonyms": [],
     "en": "",
     "ja": "俺と悠兄!"
   },
-  "start_date": "2027-01",
+  "start_date": "2027-01-10",
   "synopsis": "Elementary schooler Tsubaki is head over heels for his childhood friend, Yuu, a gentle and easygoing high schooler. Though Yuu always treats him with care, he can't help but see Tsubaki as just a kid. But Tsubaki is determined—\"I'll grow up fast and make Yuu-nii happy!\" With youthful determination and an earnest heart, Tsubaki's love story is just beginning—a heartfelt tale of innocence, admiration, and the bonds that grow over time.\n\n(Source: MAL News)",
-  "popularity": 10212,
-  "num_list_users": 4450,
-  "num_scoring_users": 1,
+  "popularity": 9927,
+  "num_list_users": 4850,
+  "num_scoring_users": 0,
   "nsfw": "gray",
   "created_at": "2025-03-21T15:27:50+00:00",
-  "updated_at": "2026-11-14T07:25:03+00:00",
+  "updated_at": "2026-12-16T12:09:59+00:00",
   "media_type": "tv",
   "status": "not_yet_aired",
   "genres": [
@@ -30,6 +30,10 @@
   "start_season": {
     "year": 2027,
     "season": "winter"
+  },
+  "broadcast": {
+    "day_of_the_week": "sunday",
+    "start_time": "22:00"
   },
   "source": "web_manga",
   "average_episode_duration": 0,

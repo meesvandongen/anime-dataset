@@ -1,0 +1,45 @@
+{
+  "id": 65747,
+  "title": "Kenda Master Ken: Shin Movie - Warai",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1303/162046.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1303/162046l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "ケンダマスター拳 しんげきじょうばん：笑"
+  },
+  "start_date": "2022-03-21",
+  "end_date": "2022-03-21",
+  "synopsis": "A crowdfunded feature-length remake and expansion of Pierre Itou's 2021 viral short film, this theatrical version presents the story uncut and uncensored with its original full voice cast, prior to being re-edited into a toned-down, two-actor broadcast version for television.",
+  "rank": 18359,
+  "popularity": 30958,
+  "num_list_users": 13,
+  "num_scoring_users": 1,
+  "nsfw": "gray",
+  "created_at": "2026-12-13T19:23:45+00:00",
+  "updated_at": "2026-12-14T09:11:08+00:00",
+  "media_type": "movie",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 4,
+      "name": "Comedy"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2022,
+    "season": "winter"
+  },
+  "source": "original",
+  "average_episode_duration": 5220,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 2252,
+      "name": "Studio Kingyoiro"
+    }
+  ]
+}

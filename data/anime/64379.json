@@ -1,0 +1,46 @@
+{
+  "id": 64379,
+  "title": "Saikyou Mahoushi no Inton Keikaku",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1701/158433.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1701/158433l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "The Greatest Magicmaster's Retirement Plan",
+    "ja": "最強魔法師の隠遁計画"
+  },
+  "start_date": "2027-04",
+  "synopsis": "In a world where the Fiends run rampant... Magicmaster Alus Reigin, the young prodigy that has defeated more Fiends and reclaimed more of humanity's lost territory than anyone else alive, requests retirement from military service at age 16. But due to the twists and turns of fate surrounding his status as the No. 1 Magicmaster in the nation—the top Magicmaster out of more than 100,000—he ends up as a student at a special magical institute, hiding his identity and training his successors – a pair of beautiful Magicmaster girls! Not to mention continuing to defeat Fiends in secret... Get ready—the epic adventure of the Greatest Magicmaster Alus Reigin begins now!\n\n(Source: J-Novel Club)",
+  "popularity": 10615,
+  "num_list_users": 3978,
+  "num_scoring_users": 0,
+  "nsfw": "white",
+  "created_at": "2026-06-10T11:55:21+00:00",
+  "updated_at": "2026-12-16T09:21:19+00:00",
+  "media_type": "tv",
+  "status": "not_yet_aired",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    }
+  ],
+  "num_episodes": 0,
+  "start_season": {
+    "year": 2027,
+    "season": "spring"
+  },
+  "source": "light_novel",
+  "average_episode_duration": 0,
+  "studios": [
+    {
+      "id": 723,
+      "name": "Hotline"
+    }
+  ]
+}

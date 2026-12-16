@@ -1,0 +1,39 @@
+{
+  "id": 65723,
+  "title": "Negai no Kaze to Sangoshou (December 9, 2026)",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1970/161847.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1970/161847l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "願いの風と珊瑚礁"
+  },
+  "start_date": "2026-12-09",
+  "end_date": "2026-12-09",
+  "synopsis": "Music video for the song Negai no Kaze to Sangoshou by Yuu Takahashi.",
+  "popularity": 30850,
+  "num_list_users": 35,
+  "num_scoring_users": 17,
+  "nsfw": "white",
+  "created_at": "2026-12-13T03:57:09+00:00",
+  "updated_at": "2026-12-13T03:57:09+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 19,
+      "name": "Music"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "source": "original",
+  "average_episode_duration": 157,
+  "rating": "g",
+  "studios": []
+}

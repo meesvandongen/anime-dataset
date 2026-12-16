@@ -1,0 +1,63 @@
+{
+  "id": 65753,
+  "title": "Kusuriya no Hitorigoto: Itsuwari no Hi to Saigo no Butai",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1581/162077.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1581/162077l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "Kusuriya no Hitorigoto 2nd Season Recap"
+    ],
+    "en": "The Apothecary Diaries: The False Princess and the Final Act",
+    "ja": "薬屋のひとりごと 偽りの妃と最後の舞台"
+  },
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-11",
+  "synopsis": "A recap special condensing the second cour of Kusuriya no Hitorigoto 2nd Season (episodes 13–24), featuring newly animated bonus footage at the end that adapts the short story \"Sazen's Secret.\"",
+  "rank": 18674,
+  "popularity": 22165,
+  "num_list_users": 310,
+  "num_scoring_users": 34,
+  "nsfw": "white",
+  "created_at": "2026-12-14T12:08:16+00:00",
+  "updated_at": "2026-12-14T18:11:08+00:00",
+  "media_type": "tv_special",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 13,
+      "name": "Historical"
+    },
+    {
+      "id": 67,
+      "name": "Medical"
+    },
+    {
+      "id": 7,
+      "name": "Mystery"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "source": "light_novel",
+  "average_episode_duration": 5640,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 28,
+      "name": "OLM"
+    },
+    {
+      "id": 2705,
+      "name": "TOHO animation STUDIO"
+    }
+  ]
+}

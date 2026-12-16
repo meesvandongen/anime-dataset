@@ -1,0 +1,53 @@
+{
+  "id": 60525,
+  "title": "Nozomanu Fushi no Boukensha II",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1424/161688.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1424/161688l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "Nozomanu Fushi no Boukensha 2nd Season"
+    ],
+    "en": "The Unwanted Undead Adventurer Season 2",
+    "ja": "望まぬ不死の冒険者Ⅱ"
+  },
+  "start_date": "2027-04",
+  "synopsis": "Second season of Nozomanu Fushi no Boukensha.",
+  "popularity": 4233,
+  "num_list_users": 39918,
+  "num_scoring_users": 0,
+  "nsfw": "white",
+  "created_at": "2024-12-15T14:08:51+00:00",
+  "updated_at": "2026-12-12T09:12:40+00:00",
+  "media_type": "tv",
+  "status": "not_yet_aired",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    }
+  ],
+  "num_episodes": 0,
+  "start_season": {
+    "year": 2027,
+    "season": "spring"
+  },
+  "source": "light_novel",
+  "average_episode_duration": 0,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 957,
+      "name": "Connect"
+    }
+  ]
+}
