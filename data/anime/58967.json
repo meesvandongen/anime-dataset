@@ -1,0 +1,56 @@
+{
+  "id": 58967,
+  "title": "Haikyuu!! Movie: vs. Chiisana Kyojin",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1550/162092.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1550/162092l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "劇場版ハイキュー!! VS 小さな巨人"
+  },
+  "start_date": "2027-06-04",
+  "end_date": "2027-06-04",
+  "synopsis": "The second Haikyuu!! Final movie.",
+  "popularity": 3404,
+  "num_list_users": 59020,
+  "num_scoring_users": 3,
+  "nsfw": "white",
+  "created_at": "2024-05-31T07:10:08+00:00",
+  "updated_at": "2026-12-20T06:30:08+00:00",
+  "media_type": "movie",
+  "status": "not_yet_aired",
+  "genres": [
+    {
+      "id": 23,
+      "name": "School"
+    },
+    {
+      "id": 27,
+      "name": "Shounen"
+    },
+    {
+      "id": 30,
+      "name": "Sports"
+    },
+    {
+      "id": 77,
+      "name": "Team Sports"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2027,
+    "season": "spring"
+  },
+  "source": "manga",
+  "average_episode_duration": 0,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 10,
+      "name": "Production I.G"
+    }
+  ]
+}

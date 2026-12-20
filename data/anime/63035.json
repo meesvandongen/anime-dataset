@@ -1,9 +1,9 @@
 {
   "id": 63035,
-  "title": "Everyday Host (Zoku-hen)",
+  "title": "Everyday Host Season 2",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1584/153912.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1584/153912l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1259/162181.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1259/162181l.jpg"
   },
   "alternative_titles": {
     "synonyms": [
@@ -11,17 +11,17 @@
       "Ebuhosu"
     ],
     "en": "",
-    "ja": "えぶりでいホスト 続編"
+    "ja": "えぶりでいホスト Season2"
   },
-  "start_date": "2027-01",
+  "start_date": "2027-01-14",
   "synopsis": "Sequel to Everyday Host.",
-  "popularity": 15049,
-  "num_list_users": 1182,
+  "popularity": 14792,
+  "num_list_users": 1261,
   "num_scoring_users": 0,
   "nsfw": "white",
   "created_at": "2025-11-29T15:18:55+00:00",
-  "updated_at": "2025-11-29T15:18:55+00:00",
-  "media_type": "unknown",
+  "updated_at": "2026-12-18T11:51:36+00:00",
+  "media_type": "tv",
   "status": "not_yet_aired",
   "genres": [
     {
@@ -46,7 +46,17 @@
     "year": 2027,
     "season": "winter"
   },
+  "broadcast": {
+    "day_of_the_week": "thursday",
+    "start_time": "00:26"
+  },
   "source": "4_koma_manga",
   "average_episode_duration": 0,
-  "studios": []
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 866,
+      "name": "Fanworks"
+    }
+  ]
 }

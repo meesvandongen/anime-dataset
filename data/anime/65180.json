@@ -1,0 +1,56 @@
+{
+  "id": 65180,
+  "title": "Nue no Onmyouji",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1606/160517.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1606/160517l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "Nue's Exorcist"
+    ],
+    "en": "",
+    "ja": "鵺の陰陽師"
+  },
+  "start_date": "2027-07",
+  "synopsis": "Gakurou Yajima has been able to see genyou, a kind of youkai that nobody else notices, since he was a child. He's learned to live with it. Then he starts high school, and the school turns out to have a room that no one knows about.\n\nSomeone has been living in it. She's a genyou named Nue, a girl who loves video games and has spent years sitting in that room waiting for a person to find it. Gakurou does, and the two of them meet.\n\nFrom there the story follows Gakurou and Nue around the school grounds as he takes his first steps as a modern-day onmyouji.\n\n(Source: MAL News)",
+  "popularity": 11548,
+  "num_list_users": 3068,
+  "num_scoring_users": 1,
+  "nsfw": "white",
+  "created_at": "2026-10-12T15:07:17+00:00",
+  "updated_at": "2026-10-12T15:12:17+00:00",
+  "media_type": "tv",
+  "status": "not_yet_aired",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    },
+    {
+      "id": 27,
+      "name": "Shounen"
+    },
+    {
+      "id": 37,
+      "name": "Supernatural"
+    }
+  ],
+  "num_episodes": 0,
+  "start_season": {
+    "year": 2027,
+    "season": "summer"
+  },
+  "source": "manga",
+  "average_episode_duration": 0,
+  "studios": [
+    {
+      "id": 101,
+      "name": "Studio Hibari"
+    }
+  ]
+}

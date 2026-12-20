@@ -1,36 +1,37 @@
 {
   "id": 65341,
-  "title": "Puri Toro!",
+  "title": "Maboro Shimin no Nichijo",
   "main_picture": {
     "medium": "https://cdn.myanimelist.net/images/anime/1499/160926.jpg",
     "large": "https://cdn.myanimelist.net/images/anime/1499/160926l.jpg"
   },
   "alternative_titles": {
-    "synonyms": [],
+    "synonyms": [
+      "Daily Life of Maboro Citizens"
+    ],
     "en": "",
-    "ja": "プリ撮ろ！"
+    "ja": "まぼろ市民の日常"
   },
   "start_date": "2026-03-01",
-  "end_date": "2026-03-01",
-  "synopsis": "Three friends visit a purikura photo booth to take pictures together. Their different approaches to posing turn a simple outing into a playful contest.",
-  "rank": 20158,
-  "popularity": 30826,
-  "num_list_users": 40,
+  "synopsis": "Daily Life of Maboro Citizens is a series of short animations by Ozu.",
+  "rank": 18934,
+  "popularity": 30771,
+  "num_list_users": 49,
   "num_scoring_users": 16,
   "nsfw": "white",
   "created_at": "2026-11-07T16:13:57+00:00",
-  "updated_at": "2026-12-06T14:52:01+00:00",
+  "updated_at": "2026-12-17T09:26:54+00:00",
   "media_type": "ona",
-  "status": "finished_airing",
+  "status": "currently_airing",
   "genres": [
     {
       "id": 4,
       "name": "Comedy"
     }
   ],
-  "num_episodes": 1,
+  "num_episodes": 0,
   "start_season": {
-    "year": 2026,
+    "year": 2025,
     "season": "winter"
   },
   "source": "original",

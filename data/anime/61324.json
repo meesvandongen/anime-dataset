@@ -1,23 +1,23 @@
 {
   "id": 61324,
-  "title": "BanG Dream! MyGO!!!!! / Ave Mujica",
+  "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1278/155747.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1278/155747l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1034/162157.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1034/162157l.jpg"
   },
   "alternative_titles": {
     "synonyms": [],
     "en": "",
-    "ja": "BanG Dream! It's MyGO!!!!! BanG Dream! Ave Mujica 続編"
+    "ja": "BanG Dream! MyGO!!!!! // Ave Mujica"
   },
-  "start_date": "2027-01-08",
+  "start_date": "2027-01-09",
   "synopsis": "Sequel to BanG Dream! Ave Mujica and BanG Dream! It's MyGO!!!!!.",
-  "popularity": 7999,
-  "num_list_users": 8528,
-  "num_scoring_users": 1,
+  "popularity": 7941,
+  "num_list_users": 8701,
+  "num_scoring_users": 0,
   "nsfw": "white",
   "created_at": "2025-03-27T16:06:47+00:00",
-  "updated_at": "2026-12-16T12:01:05+00:00",
+  "updated_at": "2026-12-17T10:17:51+00:00",
   "media_type": "tv",
   "status": "not_yet_aired",
   "genres": [
@@ -36,11 +36,16 @@
     "season": "winter"
   },
   "broadcast": {
-    "day_of_the_week": "friday",
-    "start_time": "23:30"
+    "day_of_the_week": "saturday",
+    "start_time": "00:15"
   },
   "source": "mixed_media",
   "average_episode_duration": 0,
   "rating": "pg_13",
-  "studios": []
+  "studios": [
+    {
+      "id": 3194,
+      "name": "Nichicaline"
+    }
+  ]
 }

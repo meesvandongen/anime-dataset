@@ -2,8 +2,8 @@
   "id": 9488,
   "title": "Cencoroll Connect",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1454/99902.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1454/99902l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1454/99902.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/1454/99902l.webp"
   },
   "alternative_titles": {
     "synonyms": [
@@ -16,10 +16,10 @@
   "end_date": "2019-06-29",
   "synopsis": "The sequel to Cencoroll.",
   "mean": 7.19,
-  "rank": 3879,
-  "popularity": 3913,
-  "num_list_users": 46349,
-  "num_scoring_users": 9301,
+  "rank": 3881,
+  "popularity": 3915,
+  "num_list_users": 46370,
+  "num_scoring_users": 9312,
   "nsfw": "white",
   "created_at": "2010-09-02T15:13:46+00:00",
   "updated_at": "2023-09-15T06:30:55+00:00",
@@ -43,5 +43,14 @@
   "source": "original",
   "average_episode_duration": 4459,
   "rating": "pg_13",
-  "studios": []
+  "studios": [
+    {
+      "id": 17,
+      "name": "Aniplex"
+    },
+    {
+      "id": 1835,
+      "name": "CloverWorks"
+    }
+  ]
 }
