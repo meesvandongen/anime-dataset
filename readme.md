@@ -22,8 +22,9 @@ Where `${image}` is the part of the URL that is in the CSV file. For example, th
 
 ## Ranks over time
 
-`site/` is a static page that charts how anime ranks (and scores) moved day by day. The data is
-reconstructed from the git history of `data/anime.csv`:
+`site/` is a static page for exploring how anime ranks (and scores) moved day by day: **Explore** (scrub or
+play through time while the whole top 500 re-sorts), **Heatmap** (every anime x every day) and **Compare**
+(hand-picked lines). The data is reconstructed from the git history of `data/anime.csv`:
 
 ```sh
 bun run history          # writes site/history.json (needs the full git history, not a shallow clone)
