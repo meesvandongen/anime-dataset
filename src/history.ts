@@ -120,12 +120,14 @@ function* readBlobs(specs: string[]): Generator<Buffer | null> {
 const blobs = readBlobs(days.map(([, sha]) => `${sha}:${CSV_PATH}`));
 
 // --- 3. parse snapshots ------------------------------------------------------
-type Snap = {
-  date: string;
-  rows: Map<number, { rank: number; score: number }>;
-  meta: Map<number, { title: string; titleEn: string; image: string; type: string; year: string }>;
-};
-const snaps: Snap[] = [];
+// Memory matters here: ~25k anime x ~1000 days. Keep dense typed arrays per
+// anime (rank, score x100) instead of per-snapshot maps, and only the most
+// recent metadata. (A Map-per-snapshot version gets OOM-killed on CI runners.)
+type Meta = { title: string; titleEn: string; image: string; type: string; year: string };
+const ranks = new Map<number, Uint16Array>();
+const scores = new Map<number, Uint16Array>();
+const metas = new Map<number, Meta>();
+const rankedDays: number[] = []; // indices into `days` that have a rank column
 let i = -1;
 for (const blob of blobs) {
   i++;
@@ -136,15 +138,23 @@ for (const blob of blobs) {
   const [cId, cRank, cMean] = ["id", "rank", "mean"].map(col);
   if (cRank === -1) continue; // earliest snapshots have no rank column
   const [cTitle, cEn, cImg, cType, cStart] = ["title", "titleEn", "image", "media_type", "start_date"].map(col);
-  const rows: Snap["rows"] = new Map();
-  const meta: Snap["meta"] = new Map();
+  const k = rankedDays.length;
+  rankedDays.push(i);
   for (let r = 1; r < table.length; r++) {
     const f = table[r];
     const rank = parseInt(f[cRank]);
     if (!rank) continue;
     const id = parseInt(f[cId]);
-    rows.set(id, { rank, score: parseFloat(f[cMean]) || 0 });
-    meta.set(id, {
+    let rk = ranks.get(id);
+    if (!rk) {
+      rk = new Uint16Array(days.length);
+      ranks.set(id, rk);
+      scores.set(id, new Uint16Array(days.length));
+    }
+    rk[k] = Math.min(rank, 65535);
+    scores.get(id)![k] = Math.round((parseFloat(f[cMean]) || 0) * 100);
+    // later snapshots overwrite earlier ones, so this ends up as the latest
+    metas.set(id, {
       title: f[cTitle],
       titleEn: f[cEn],
       image: f[cImg],
@@ -152,18 +162,18 @@ for (const blob of blobs) {
       year: (f[cStart] || "").slice(0, 4),
     });
   }
-  snaps.push({ date: days[i][0], rows, meta });
 }
-console.log(`${snaps.length} snapshots with rank data (${snaps[0].date} .. ${snaps.at(-1)!.date})`);
+const dates = rankedDays.map((d) => days[d][0]);
+console.log(`${dates.length} snapshots with rank data (${dates[0]} .. ${dates.at(-1)})`);
 
 // --- 4. keep anime that were ever in the top N -------------------------------
-const keep = new Set<number>();
-for (const s of snaps) for (const [id, v] of s.rows) if (v.rank <= TOP_N) keep.add(id);
-
-const anime = [...keep].map((id) => {
-  let m: Snap["meta"] extends Map<number, infer V> ? V : never = undefined as any;
-  for (let i = snaps.length - 1; i >= 0 && !m; i--) m = snaps[i].meta.get(id)!;
-  return {
+const anime = [];
+for (const [id, rk] of ranks) {
+  let best = Infinity;
+  for (let k = 0; k < dates.length; k++) if (rk[k] && rk[k] < best) best = rk[k];
+  if (best > TOP_N) continue;
+  const m = metas.get(id)!;
+  anime.push({
     id,
     title: m.titleEn || m.title,
     titleOriginal: m.titleEn && m.titleEn !== m.title ? m.title : undefined,
@@ -171,17 +181,17 @@ const anime = [...keep].map((id) => {
     type: m.type,
     year: m.year,
     // 0 = not ranked in that snapshot. Score is stored as an integer (x100).
-    rank: snaps.map((s) => s.rows.get(id)?.rank ?? 0),
-    score: snaps.map((s) => Math.round((s.rows.get(id)?.score ?? 0) * 100)),
-  };
-});
+    rank: Array.from(rk.subarray(0, dates.length)),
+    score: Array.from(scores.get(id)!.subarray(0, dates.length)),
+  });
+}
 // order by latest rank (unranked last), so the default selection is "today's top"
-const last = snaps.length - 1;
+const last = dates.length - 1;
 anime.sort((a, b) => (a.rank[last] || 1e9) - (b.rank[last] || 1e9) || a.id - b.id);
 
 fs.mkdirSync("site", { recursive: true });
 fs.writeFileSync(
   OUT_PATH,
-  JSON.stringify({ generated: new Date().toISOString(), topN: TOP_N, dates: snaps.map((s) => s.date), anime }),
+  JSON.stringify({ generated: new Date().toISOString(), topN: TOP_N, dates, anime }),
 );
 console.log(`${anime.length} anime -> ${OUT_PATH} (${(fs.statSync(OUT_PATH).size / 1024).toFixed(0)} KiB)`);
