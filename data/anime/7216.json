@@ -14,11 +14,11 @@
   },
   "start_date": "1990-06-10",
   "end_date": "1990-06-10",
-  "synopsis": "Each episode tells a different story from Grimm's Fairy Tales. ",
+  "synopsis": "Ten classic fairy tales, originally created to help Japanese children learn English.",
   "mean": 5.95,
-  "rank": 11422,
-  "popularity": 16799,
-  "num_list_users": 777,
+  "rank": 11425,
+  "popularity": 16808,
+  "num_list_users": 779,
   "num_scoring_users": 187,
   "nsfw": "white",
   "created_at": "2009-09-20T22:26:43+00:00",
@@ -46,5 +46,10 @@
   },
   "average_episode_duration": 660,
   "rating": "g",
-  "studios": []
+  "studios": [
+    {
+      "id": 404,
+      "name": "Studio Unicorn"
+    }
+  ]
 }
