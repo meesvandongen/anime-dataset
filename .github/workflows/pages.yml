@@ -30,7 +30,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0 # the site is built from the full git history
-      - uses: oven-sh/setup-bun@v1
+      - uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
       - run: bun install
