@@ -32,4 +32,7 @@ jobs:
 
       - run: "bun run csv"
 
+      # Only commit scraped data on main/schedule runs. Committing on PR branches
+      # (e.g. Renovate) makes them conflict with main and blocks Renovate from rebasing.
       - uses: stefanzweifel/git-auto-commit-action@v5
+        if: github.event_name != 'pull_request'
