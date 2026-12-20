@@ -6,74 +6,152 @@
     <title>Anime ranks over time</title>
     <meta
       name="description"
-      content="How the MyAnimeList ranking of anime has moved day by day, reconstructed from the git history of the anime dataset."
+      content="Explore how the MyAnimeList ranking of anime has moved day by day, reconstructed from the git history of the anime dataset."
     />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main>
-      <header>
+    <header class="top">
+      <div class="wrap bar">
         <h1>Anime ranks over time</h1>
-        <p class="lede" id="lede">Loading history…</p>
-      </header>
+        <nav id="tabs" aria-label="Views">
+          <button type="button" data-v="explore">Explore</button>
+          <button type="button" data-v="heatmap">Heatmap</button>
+          <button type="button" data-v="compare">Compare</button>
+        </nav>
+      </div>
+    </header>
 
-      <section class="filters" aria-label="Chart controls">
-        <div class="seg" role="group" aria-label="Metric" id="metric">
-          <button type="button" data-v="rank" aria-pressed="true">Rank</button>
-          <button type="button" data-v="score" aria-pressed="false">Score</button>
+    <main class="wrap">
+      <p class="lede" id="lede">Loading history…</p>
+
+      <!-- EXPLORE: a time machine for the leaderboard -->
+      <section id="v-explore" class="view" hidden>
+        <div class="toolbar sticky">
+          <div class="scrub">
+            <button type="button" class="ghost icon" id="play" aria-label="Play">▶</button>
+            <button type="button" class="ghost icon" id="prev" aria-label="Previous day">◀</button>
+            <input id="slider" type="range" min="0" step="1" aria-label="Date" />
+            <button type="button" class="ghost icon" id="next" aria-label="Next day">▶︎</button>
+            <output id="date" class="date" for="slider"></output>
+          </div>
+          <div class="ticks" id="slider-ticks" aria-hidden="true"></div>
         </div>
-        <div class="seg" role="group" aria-label="Date range" id="range">
-          <button type="button" data-v="30" aria-pressed="false">30D</button>
-          <button type="button" data-v="90" aria-pressed="false">90D</button>
-          <button type="button" data-v="365" aria-pressed="false">1Y</button>
-          <button type="button" data-v="0" aria-pressed="true">All</button>
+        <div class="filters">
+          <label>Speed
+            <select id="speed">
+              <option value="7">1 week / sec</option>
+              <option value="30" selected>1 month / sec</option>
+              <option value="90">3 months / sec</option>
+            </select>
+          </label>
+          <label>Change vs.
+            <select id="cmp">
+              <option value="1">1 day ago</option>
+              <option value="7">1 week ago</option>
+              <option value="30" selected>30 days ago</option>
+              <option value="90">90 days ago</option>
+              <option value="365">1 year ago</option>
+            </select>
+          </label>
+          <label>Sort
+            <select id="sort">
+              <option value="rank">Rank</option>
+              <option value="rise">Biggest climbers</option>
+              <option value="fall">Biggest drops</option>
+              <option value="score">Score</option>
+            </select>
+          </label>
+          <label>Type
+            <select id="type"><option value="">All</option></select>
+          </label>
+          <input id="lb-q" type="search" placeholder="Filter by title…" aria-label="Filter by title" autocomplete="off" />
         </div>
-        <div class="search">
-          <input
-            id="q"
-            type="search"
-            placeholder="Add an anime…"
-            autocomplete="off"
-            role="combobox"
-            aria-expanded="false"
-            aria-controls="results"
-            aria-label="Search anime to add to the chart"
-          />
-          <ul id="results" role="listbox" hidden></ul>
+        <p class="hint" id="lb-summary" role="status"></p>
+        <div class="lb" id="lb">
+          <div class="lb-head" aria-hidden="true">
+            <span>#</span><span id="lb-dh">Change</span><span>Title</span><span class="r">Score</span>
+            <span id="lb-sh" class="r">Rank history</span>
+          </div>
+          <div class="lb-body" id="lb-body"></div>
         </div>
-        <button type="button" class="ghost" id="top">Top 8 today</button>
-        <button type="button" class="ghost" id="clear">Clear</button>
       </section>
 
-      <ul class="chips" id="chips" aria-label="Selected anime"></ul>
-      <p class="hint" id="hint" role="status"></p>
-
-      <section class="card" aria-label="Chart">
-        <div id="chart" tabindex="0" aria-describedby="chart-help"></div>
-        <p class="hint" id="chart-help">
-          Hover or use ← → to read values. A gap in a line means the anime had no rank that day.
-        </p>
-        <div id="tip" class="tip" role="status" hidden></div>
+      <!-- HEATMAP: every anime x every day -->
+      <section id="v-heatmap" class="view" hidden>
+        <div class="filters">
+          <label>Sort
+            <select id="hm-sort">
+              <option value="current">Current rank</option>
+              <option value="best">Best rank ever</option>
+              <option value="climb">Biggest climb (all time)</option>
+              <option value="drop">Biggest drop (all time)</option>
+              <option value="vol">Most volatile</option>
+              <option value="year">Newest first</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+          <label>Show
+            <select id="hm-best">
+              <option value="25">Ever in top 25</option>
+              <option value="100">Ever in top 100</option>
+              <option value="250">Ever in top 250</option>
+              <option value="500" selected>Everything</option>
+            </select>
+          </label>
+          <label>Rows
+            <select id="hm-density">
+              <option value="16" selected>Comfortable</option>
+              <option value="6">Compact</option>
+            </select>
+          </label>
+          <span class="legend" aria-hidden="true">
+            <span>#500+</span><canvas id="hm-legend" width="120" height="10"></canvas><span>#1</span>
+          </span>
+        </div>
+        <p class="hint" id="hm-summary" role="status"></p>
+        <div class="hm" id="hm-wrap">
+          <div class="hm-scroll" id="hm-scroll">
+            <div class="hm-inner" id="hm-inner">
+              <canvas id="hm-canvas" role="img" aria-label="Heatmap of every anime's rank on every day. Darker is better. Use the Explore or Compare views for text."></canvas>
+            </div>
+          </div>
+          <div class="tip" id="hm-tip" hidden></div>
+        </div>
+        <p class="hint">Each row is an anime, each column a day. Click a cell to jump to that date and open the anime.</p>
       </section>
 
-      <details class="card table-view">
-        <summary>Show as table</summary>
-        <div class="scroll"><table id="summary"></table></div>
-      </details>
-
-      <section class="card" aria-labelledby="movers-h">
-        <h2 id="movers-h">Biggest movers <span class="muted" id="movers-range"></span></h2>
-        <p class="hint">Rank change across the selected date range. Click a title to add it to the chart.</p>
-        <div class="movers">
-          <div>
-            <h3>Climbed</h3>
-            <ol id="up" class="mover-list"></ol>
+      <!-- COMPARE: hand-picked lines -->
+      <section id="v-compare" class="view" hidden>
+        <div class="filters">
+          <div class="seg" role="group" aria-label="Metric" id="metric">
+            <button type="button" data-v="rank" aria-pressed="true">Rank</button>
+            <button type="button" data-v="score" aria-pressed="false">Score</button>
           </div>
-          <div>
-            <h3>Dropped</h3>
-            <ol id="down" class="mover-list"></ol>
+          <div class="seg" role="group" aria-label="Date range" id="range">
+            <button type="button" data-v="30" aria-pressed="false">30D</button>
+            <button type="button" data-v="90" aria-pressed="false">90D</button>
+            <button type="button" data-v="365" aria-pressed="false">1Y</button>
+            <button type="button" data-v="0" aria-pressed="true">All</button>
           </div>
+          <div class="search">
+            <input id="q" type="search" placeholder="Add an anime…" autocomplete="off" role="combobox"
+              aria-expanded="false" aria-controls="results" aria-label="Search anime to add to the chart" />
+            <ul id="results" role="listbox" hidden></ul>
+          </div>
+          <button type="button" class="ghost" id="top">Top 5 today</button>
+          <button type="button" class="ghost" id="clear">Clear</button>
         </div>
+        <ul class="chips" id="chips" aria-label="Selected anime"></ul>
+        <p class="hint" id="hint" role="status"></p>
+        <section class="card" aria-label="Chart">
+          <div id="chart" class="big"></div>
+          <p class="hint">Hover or use ← → to read values. A gap in a line means the anime had no rank that day. Click to jump Explore to that date.</p>
+        </section>
+        <details class="card table-view">
+          <summary>Show as table</summary>
+          <div class="scroll"><table id="summary"></table></div>
+        </details>
       </section>
 
       <footer>
@@ -85,6 +163,8 @@
         </p>
       </footer>
     </main>
+
+    <aside id="drawer" hidden aria-label="Anime details"></aside>
     <script type="module" src="app.js"></script>
   </body>
 </html>
