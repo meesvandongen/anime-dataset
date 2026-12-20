@@ -1,0 +1,44 @@
+name: Deploy ranks site
+
+# Rebuilt once a year (1 January), when the site itself changes, or by hand
+# from the Actions tab.
+on:
+  schedule:
+    - cron: "0 5 1 1 *"
+  push:
+    branches: ["main"]
+    paths: ["site/**", "src/history.ts", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0 # the site is built from the full git history
+      - uses: oven-sh/setup-bun@v1
+        with:
+          bun-version: latest
+      - run: bun install
+      - name: Build rank history
+        run: bun run history
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
