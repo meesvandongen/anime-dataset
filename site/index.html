@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anime ranks over time</title>
+    <meta
+      name="description"
+      content="How the MyAnimeList ranking of anime has moved day by day, reconstructed from the git history of the anime dataset."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Anime ranks over time</h1>
+        <p class="lede" id="lede">Loading history…</p>
+      </header>
+
+      <section class="filters" aria-label="Chart controls">
+        <div class="seg" role="group" aria-label="Metric" id="metric">
+          <button type="button" data-v="rank" aria-pressed="true">Rank</button>
+          <button type="button" data-v="score" aria-pressed="false">Score</button>
+        </div>
+        <div class="seg" role="group" aria-label="Date range" id="range">
+          <button type="button" data-v="30" aria-pressed="false">30D</button>
+          <button type="button" data-v="90" aria-pressed="false">90D</button>
+          <button type="button" data-v="365" aria-pressed="false">1Y</button>
+          <button type="button" data-v="0" aria-pressed="true">All</button>
+        </div>
+        <div class="search">
+          <input
+            id="q"
+            type="search"
+            placeholder="Add an anime…"
+            autocomplete="off"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls="results"
+            aria-label="Search anime to add to the chart"
+          />
+          <ul id="results" role="listbox" hidden></ul>
+        </div>
+        <button type="button" class="ghost" id="top">Top 8 today</button>
+        <button type="button" class="ghost" id="clear">Clear</button>
+      </section>
+
+      <ul class="chips" id="chips" aria-label="Selected anime"></ul>
+      <p class="hint" id="hint" role="status"></p>
+
+      <section class="card" aria-label="Chart">
+        <div id="chart" tabindex="0" aria-describedby="chart-help"></div>
+        <p class="hint" id="chart-help">
+          Hover or use ← → to read values. A gap in a line means the anime had no rank that day.
+        </p>
+        <div id="tip" class="tip" role="status" hidden></div>
+      </section>
+
+      <details class="card table-view">
+        <summary>Show as table</summary>
+        <div class="scroll"><table id="summary"></table></div>
+      </details>
+
+      <section class="card" aria-labelledby="movers-h">
+        <h2 id="movers-h">Biggest movers <span class="muted" id="movers-range"></span></h2>
+        <p class="hint">Rank change across the selected date range. Click a title to add it to the chart.</p>
+        <div class="movers">
+          <div>
+            <h3>Climbed</h3>
+            <ol id="up" class="mover-list"></ol>
+          </div>
+          <div>
+            <h3>Dropped</h3>
+            <ol id="down" class="mover-list"></ol>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>
+          Built from the daily commits of
+          <a href="https://github.com/meesvandongen/anime-dataset">meesvandongen/anime-dataset</a>.
+          Covers every anime that has been in the top <span id="topn">500</span> on at least one day. Data from
+          <a href="https://myanimelist.net">MyAnimeList</a>; rank 1 is best.
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -20,6 +20,19 @@ To save some extra space, same parts of the image URLs have been removed from th
 
 Where `${image}` is the part of the URL that is in the CSV file. For example, the image URL for the anime with ID 1 is `https://cdn.myanimelist.net/images/anime/4/19644.jpg`.
 
+## Ranks over time
+
+`site/` is a static page that charts how anime ranks (and scores) moved day by day. The data is
+reconstructed from the git history of `data/anime.csv`:
+
+```sh
+bun run history          # writes site/history.json (needs the full git history, not a shallow clone)
+bunx serve site          # or any static file server
+```
+
+`.github/workflows/pages.yml` rebuilds and deploys it to GitHub Pages once a year (1 January), when `site/` changes, or on demand via
+"Run workflow" in the Actions tab (set Settings → Pages → Source to "GitHub Actions" once).
+
 ## Standalone
 
 - Anime Standalone: A list of all known anime on MyAnimeList, together with their genres and studios. This endpoint can be used to get all information in one go, but is a bit bigger than the other tables combined.

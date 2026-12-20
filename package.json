@@ -8,7 +8,8 @@
   "scripts": {
     "generate": "bunx @hey-api/openapi-ts",
     "scrape": "bun ./src/scrape.ts",
-    "csv": "bun run ./src/csv.ts"
+    "csv": "bun run ./src/csv.ts",
+    "history": "bun ./src/history.ts"
   },
   "dependencies": {
     "csv-stringify": "^6.4.6"
