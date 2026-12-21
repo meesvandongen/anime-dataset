@@ -2,8 +2,8 @@
   "id": 42757,
   "title": "White Blue",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1566/109071.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1566/109071l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1566/109071.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/1566/109071l.webp"
   },
   "alternative_titles": {
     "synonyms": [],
@@ -14,7 +14,7 @@
   "end_date": "2021-08-27",
   "synopsis": "",
   "mean": 5.73,
-  "popularity": 8989,
+  "popularity": 8992,
   "num_list_users": 6343,
   "num_scoring_users": 2163,
   "nsfw": "gray",
