@@ -2,8 +2,8 @@
   "id": 20,
   "title": "Naruto",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1141/142503.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1141/142503l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1141/142503.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/1141/142503l.webp"
   },
   "alternative_titles": {
     "synonyms": [
@@ -18,8 +18,8 @@
   "mean": 8.03,
   "rank": 729,
   "popularity": 9,
-  "num_list_users": 3189540,
-  "num_scoring_users": 2187195,
+  "num_list_users": 3189742,
+  "num_scoring_users": 2187322,
   "nsfw": "white",
   "created_at": "2005-11-11T01:19:57+00:00",
   "updated_at": "2026-12-20T01:38:48+00:00",
