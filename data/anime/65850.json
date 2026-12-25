@@ -1,0 +1,44 @@
+{
+  "id": 65850,
+  "title": "Daijoubu.",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1463/162335.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1463/162335l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "だいじょうぶ。"
+  },
+  "start_date": "2016-08",
+  "end_date": "2016-08",
+  "synopsis": "This is the story of a small encounter experienced by Miyuki, a girl who has trouble getting along with others. Should she remember it as an adult, it may seem like such a small event that it makes her laugh.\n\n(Source: CG Anime Contest, translated)",
+  "rank": 16535,
+  "popularity": 31016,
+  "num_list_users": 15,
+  "num_scoring_users": 4,
+  "nsfw": "white",
+  "created_at": "2026-12-24T08:51:06+00:00",
+  "updated_at": "2026-12-24T13:12:47+00:00",
+  "media_type": "movie",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 23,
+      "name": "School"
+    },
+    {
+      "id": 36,
+      "name": "Slice of Life"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2016,
+    "season": "summer"
+  },
+  "source": "original",
+  "average_episode_duration": 664,
+  "rating": "g",
+  "studios": []
+}

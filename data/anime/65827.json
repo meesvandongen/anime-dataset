@@ -1,0 +1,48 @@
+{
+  "id": 65827,
+  "title": "Miho Iyagi",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1127/162305.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1127/162305l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "미호 이야기"
+  },
+  "start_date": "2011-08-26",
+  "end_date": "2011-08-26",
+  "synopsis": "A pilot episode of an unreleased animated series based on the manhwa of the same name by Hyejinyang.",
+  "rank": 19255,
+  "popularity": 31018,
+  "num_list_users": 14,
+  "num_scoring_users": 3,
+  "nsfw": "white",
+  "created_at": "2026-12-23T12:12:22+00:00",
+  "updated_at": "2026-12-24T10:17:06+00:00",
+  "media_type": "tv_special",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 13,
+      "name": "Historical"
+    },
+    {
+      "id": 37,
+      "name": "Supernatural"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2011,
+    "season": "summer"
+  },
+  "source": "web_manga",
+  "average_episode_duration": 1580,
+  "rating": "pg_13",
+  "studios": []
+}
