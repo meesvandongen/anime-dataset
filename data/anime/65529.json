@@ -12,14 +12,15 @@
   },
   "start_date": "2026-12-23",
   "synopsis": "Based on the vast science-fiction universe created by Liu Cixin, Three-Body Animated Anthology: Parallel Realms brings together six animated short films, each with its own distinct style and self-contained story. Drawing on the original work’s philosophical fables, gaps in history, and visions of the future, the anthology creates new narratives that explore the choices people make under extreme conditions and expand the visual possibilities of Chinese-style science fiction.\n\n(Source: Bilibili)",
-  "popularity": 23997,
-  "num_list_users": 215,
-  "num_scoring_users": 0,
+  "rank": 20611,
+  "popularity": 23206,
+  "num_list_users": 249,
+  "num_scoring_users": 4,
   "nsfw": "white",
   "created_at": "2026-11-23T01:12:04+00:00",
-  "updated_at": "2026-12-16T21:55:08+00:00",
+  "updated_at": "2026-12-23T03:52:40+00:00",
   "media_type": "ona",
-  "status": "not_yet_aired",
+  "status": "currently_airing",
   "genres": [
     {
       "id": 24,
@@ -32,7 +33,7 @@
     "season": "fall"
   },
   "source": "novel",
-  "average_episode_duration": 0,
+  "average_episode_duration": 1680,
   "rating": "pg_13",
   "studios": [
     {
@@ -42,6 +43,10 @@
     {
       "id": 2471,
       "name": "Wonder Cat Animation"
+    },
+    {
+      "id": 3441,
+      "name": "Hyper Pace"
     }
   ]
 }

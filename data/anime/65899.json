@@ -1,0 +1,44 @@
+{
+  "id": 65899,
+  "title": "Aoi Shiro",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1543/162382.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1543/162382l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "The Blue Castle",
+    "ja": "青い城"
+  },
+  "start_date": "2021-02-10",
+  "end_date": "2021-02-10",
+  "synopsis": "At the bottom of the Wisła River in Warsaw, a mermaid gathers Blue Castles. These castles reside within people's dreams. They are beautiful yet fragile, sometimes decaying from the passage of time, sometimes being completely destroyed. Guided by the mermaid to the dream world at the bottom of the river, the Polish girl Cissy meets Ran, a Japanese girl. Though they are separated by time and space, the two share the same loneliness.\n\n(Source: Official YouTube Channel, edited)",
+  "rank": 15601,
+  "popularity": 31065,
+  "num_list_users": 12,
+  "num_scoring_users": 3,
+  "nsfw": "white",
+  "created_at": "2026-12-25T07:08:26+00:00",
+  "updated_at": "2026-12-25T11:12:39+00:00",
+  "media_type": "movie",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2021,
+    "season": "winter"
+  },
+  "source": "other",
+  "average_episode_duration": 928,
+  "rating": "pg_13",
+  "studios": []
+}

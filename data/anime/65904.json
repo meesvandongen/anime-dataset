@@ -1,0 +1,51 @@
+{
+  "id": 65904,
+  "title": "Hoshimachi no Eki de",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1479/162387.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1479/162387l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "At Hoshimachi Station",
+    "ja": "星街の駅で"
+  },
+  "start_date": "2024-06-19",
+  "end_date": "2024-06-19",
+  "synopsis": "Music video for the song Hoshimachi no Eki de by tuki..\n\nAn inventor builds a small robot dog from hand-drawn plans, with a photo of the inventor and a woman clipped to the page. Then an explosion wrecks the workshop, and the woman is left on her own in the town. The robot dog, now damaged, still wanders the streets at night, while three strangers with metal plates over their faces find the plans and go looking for it.",
+  "popularity": 31032,
+  "num_list_users": 15,
+  "num_scoring_users": 8,
+  "nsfw": "white",
+  "created_at": "2026-12-25T07:43:57+00:00",
+  "updated_at": "2026-12-25T09:45:21+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 19,
+      "name": "Music"
+    },
+    {
+      "id": 22,
+      "name": "Romance"
+    },
+    {
+      "id": 24,
+      "name": "Sci-Fi"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2024,
+    "season": "spring"
+  },
+  "source": "original",
+  "average_episode_duration": 245,
+  "rating": "pg_13",
+  "studios": []
+}

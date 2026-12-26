@@ -1,0 +1,44 @@
+{
+  "id": 65934,
+  "title": "Sweet Surprise",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1700/162424.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1700/162424l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Sweet Surprise",
+    "ja": "すうぃーとサプライズ"
+  },
+  "start_date": "2025-02-07",
+  "end_date": "2025-02-07",
+  "synopsis": "Music video for the song Sweet Surprise by Tosaki Mimi, Shiranami Ramune, Tsumugi Kokage and Sendo Yuuhi.",
+  "popularity": 31092,
+  "num_list_users": 0,
+  "num_scoring_users": 0,
+  "nsfw": "white",
+  "created_at": "2026-12-25T19:20:08+00:00",
+  "updated_at": "2026-12-26T08:55:41+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 47,
+      "name": "Gourmet"
+    },
+    {
+      "id": 19,
+      "name": "Music"
+    }
+  ],
+  "num_episodes": 1,
+  "source": "original",
+  "average_episode_duration": 193,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 218,
+      "name": "Zexcs"
+    }
+  ]
+}

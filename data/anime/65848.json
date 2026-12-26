@@ -1,0 +1,48 @@
+{
+  "id": 65848,
+  "title": "Naita Aooni",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1133/162333.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1133/162333l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "泣いた青鬼"
+  },
+  "start_date": "2023-02-26",
+  "end_date": "2023-02-26",
+  "synopsis": "A blue-horned oni attends high school, where she grows close to a red-horned classmate.",
+  "rank": 19587,
+  "popularity": 31013,
+  "num_list_users": 22,
+  "num_scoring_users": 6,
+  "nsfw": "white",
+  "created_at": "2026-12-24T07:48:22+00:00",
+  "updated_at": "2026-12-24T13:00:59+00:00",
+  "media_type": "movie",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2023,
+    "season": "winter"
+  },
+  "source": "original",
+  "average_episode_duration": 685,
+  "rating": "pg_13",
+  "studios": []
+}

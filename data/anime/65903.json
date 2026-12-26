@@ -1,0 +1,40 @@
+{
+  "id": 65903,
+  "title": "Watashi wo Mitsukete",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1869/162386.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1869/162386l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Find Me",
+    "ja": "私を見つけて"
+  },
+  "start_date": "2025-02-21",
+  "end_date": "2025-02-21",
+  "synopsis": "Three young women talk about growing up, the homes they came from, and their wish to be loved and truly seen by their mothers. Their words come from real audio recordings.",
+  "rank": 22018,
+  "popularity": 31051,
+  "num_list_users": 13,
+  "num_scoring_users": 5,
+  "nsfw": "white",
+  "created_at": "2026-12-25T07:32:42+00:00",
+  "updated_at": "2026-12-25T09:52:54+00:00",
+  "media_type": "movie",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 8,
+      "name": "Drama"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2025,
+    "season": "winter"
+  },
+  "source": "original",
+  "average_episode_duration": 548,
+  "rating": "pg_13",
+  "studios": []
+}

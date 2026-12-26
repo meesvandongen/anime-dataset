@@ -1,0 +1,40 @@
+{
+  "id": 65924,
+  "title": "Secret Jouju: Best Friends Season 2",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1026/162413.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1026/162413l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "시크릿 쥬쥬 베스트프렌즈 시즌2"
+  },
+  "start_date": "2023-03-30",
+  "end_date": "2023-07-06",
+  "synopsis": "",
+  "rank": 20690,
+  "popularity": 31084,
+  "num_list_users": 0,
+  "num_scoring_users": 0,
+  "nsfw": "white",
+  "created_at": "2026-12-25T15:58:54+00:00",
+  "updated_at": "2026-12-26T09:08:53+00:00",
+  "media_type": "tv",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 15,
+      "name": "Kids"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    }
+  ],
+  "num_episodes": 12,
+  "source": "original",
+  "average_episode_duration": 680,
+  "rating": "pg",
+  "studios": []
+}

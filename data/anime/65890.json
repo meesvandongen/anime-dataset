@@ -1,0 +1,47 @@
+{
+  "id": 65890,
+  "title": "Don't Worry Be Happy!",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1949/162375.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1949/162375l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "DON'T WORRY BE HAPPY !"
+  },
+  "start_date": "2017-08-07",
+  "end_date": "2017-08-07",
+  "synopsis": "Music video for the song Don't Worry Be Happy! by Icekarhu.",
+  "popularity": 31037,
+  "num_list_users": 14,
+  "num_scoring_users": 6,
+  "nsfw": "white",
+  "created_at": "2026-12-24T21:02:20+00:00",
+  "updated_at": "2026-12-25T13:50:59+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 19,
+      "name": "Music"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    },
+    {
+      "id": 36,
+      "name": "Slice of Life"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2017,
+    "season": "summer"
+  },
+  "source": "original",
+  "average_episode_duration": 307,
+  "rating": "g",
+  "studios": []
+}

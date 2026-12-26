@@ -1,0 +1,52 @@
+{
+  "id": 65846,
+  "title": "Kamibiki no Monarch CM",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1884/162343.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1884/162343l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "『神引きのモナーク』2巻発売記念CM"
+  },
+  "start_date": "2026-10-16",
+  "end_date": "2026-10-16",
+  "synopsis": "Animated commercial for the second volume of the Shounen Sunday manga Kamibiki no Monarch.",
+  "popularity": 30960,
+  "num_list_users": 31,
+  "num_scoring_users": 12,
+  "nsfw": "white",
+  "created_at": "2026-12-24T04:12:44+00:00",
+  "updated_at": "2026-12-24T12:41:15+00:00",
+  "media_type": "cm",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 62,
+      "name": "Isekai"
+    },
+    {
+      "id": 27,
+      "name": "Shounen"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "source": "manga",
+  "average_episode_duration": 32,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 290,
+      "name": "Kinema Citrus"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 65923,
+  "title": "Secret Jouju: Best Friends",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1326/162412.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1326/162412l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "시크릿 쥬쥬 베스트 프렌즈"
+  },
+  "start_date": "2022-10-14",
+  "end_date": "2022-12-30",
+  "synopsis": "",
+  "rank": 20689,
+  "popularity": 31083,
+  "num_list_users": 0,
+  "num_scoring_users": 0,
+  "nsfw": "white",
+  "created_at": "2026-12-25T15:56:00+00:00",
+  "updated_at": "2026-12-26T09:08:28+00:00",
+  "media_type": "tv",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 15,
+      "name": "Kids"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    }
+  ],
+  "num_episodes": 12,
+  "source": "original",
+  "average_episode_duration": 680,
+  "rating": "pg",
+  "studios": []
+}
