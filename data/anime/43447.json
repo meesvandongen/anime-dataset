@@ -1,0 +1,49 @@
+{
+  "id": 43447,
+  "title": "Effendi de Gushi",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1409/118194.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1409/118194l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "Afanti de Gushi",
+      "Story of Effendi",
+      "Nasreddin Avanti"
+    ],
+    "en": "",
+    "ja": "阿凡提的故事"
+  },
+  "start_date": "1979-09-17",
+  "end_date": "1988",
+  "synopsis": "With his Western Regions-inspired setting, exaggerated appearance, and humorous dialogue, this legendary figure—distinguished by his goatee—has become a household name. Nasreddin Avanti is a symbol of wisdom; he detests evil, champions the downtrodden, and possesses a sharp, witty sense of humor. He strikes fear into the hearts of greedy, foolish landlords and kings alike. Through his clever interventions, he ensures that all manner of wickedness is met with unexpected, ironic, and fitting retribution. Avanti is a legendary character whose tales have long circulated throughout the Xinjiang region.\n\n(Source: Bilibili, translated)",
+  "rank": 16906,
+  "popularity": 25821,
+  "num_list_users": 158,
+  "num_scoring_users": 35,
+  "nsfw": "white",
+  "created_at": "2020-10-16T08:16:14+00:00",
+  "updated_at": "2026-12-25T19:22:04+00:00",
+  "media_type": "movie",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 15,
+      "name": "Kids"
+    }
+  ],
+  "num_episodes": 14,
+  "start_season": {
+    "year": 1979,
+    "season": "summer"
+  },
+  "source": "other",
+  "average_episode_duration": 1268,
+  "rating": "pg",
+  "studios": [
+    {
+      "id": 471,
+      "name": "Shanghai Animation Film Studio"
+    }
+  ]
+}
