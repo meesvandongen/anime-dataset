@@ -1,0 +1,48 @@
+{
+  "id": 66001,
+  "title": "Сhuldong! Fire Robo Pilot",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1163/162516.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1163/162516l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "출동! 파이어로보 파일럿"
+  },
+  "start_date": "2016-02-07",
+  "end_date": "2016-02-07",
+  "synopsis": "The pilot version of the series Gangcheolsobangdae Fire Robo.",
+  "rank": 23226,
+  "popularity": 31087,
+  "num_list_users": 25,
+  "num_scoring_users": 4,
+  "nsfw": "white",
+  "created_at": "2026-12-29T11:04:59+00:00",
+  "updated_at": "2026-12-29T11:55:42+00:00",
+  "media_type": "tv_special",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 15,
+      "name": "Kids"
+    },
+    {
+      "id": 18,
+      "name": "Mecha"
+    },
+    {
+      "id": 24,
+      "name": "Sci-Fi"
+    }
+  ],
+  "num_episodes": 5,
+  "start_season": {
+    "year": 2016,
+    "season": "winter"
+  },
+  "source": "original",
+  "average_episode_duration": 440,
+  "rating": "pg",
+  "studios": []
+}
