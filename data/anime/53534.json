@@ -16,19 +16,27 @@
   "end_date": "2024-05-17",
   "synopsis": "A movie inspired by the 10th anniversary celebrations of i☆Ris voice actress idol unit.",
   "mean": 6.57,
-  "rank": 7702,
-  "popularity": 13514,
+  "rank": 7713,
+  "popularity": 13527,
   "num_list_users": 1747,
-  "num_scoring_users": 365,
+  "num_scoring_users": 367,
   "nsfw": "gray",
   "created_at": "2022-11-07T17:35:37+00:00",
-  "updated_at": "2024-05-02T11:29:57+00:00",
+  "updated_at": "2026-12-31T01:28:30+00:00",
   "media_type": "movie",
   "status": "finished_airing",
   "genres": [
     {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
       "id": 60,
       "name": "Idols (Female)"
+    },
+    {
+      "id": 62,
+      "name": "Isekai"
     },
     {
       "id": 19,

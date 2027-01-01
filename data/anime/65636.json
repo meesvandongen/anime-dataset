@@ -1,0 +1,53 @@
+{
+  "id": 65636,
+  "title": "Yuanshen: Liu Zhounian Zhutiqu - Feng de Laixin",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1542/162546.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1542/162546l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "【原神】6周年記念テーマソング『風の思い出』"
+    ],
+    "en": "Genshin Impact: 6th Anniversary Theme Song - A Letter From the Wind",
+    "ja": "《原神》六周年主题曲《风的来信》"
+  },
+  "start_date": "2026-09-28",
+  "end_date": "2026-09-28",
+  "synopsis": "Main theme song for the 6th Anniversary of Genshin Impact.",
+  "popularity": 25731,
+  "num_list_users": 161,
+  "num_scoring_users": 63,
+  "nsfw": "white",
+  "created_at": "2026-12-06T09:52:05+00:00",
+  "updated_at": "2026-12-31T00:40:00+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 19,
+      "name": "Music"
+    },
+    {
+      "id": 36,
+      "name": "Slice of Life"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "summer"
+  },
+  "source": "game",
+  "average_episode_duration": 221,
+  "rating": "pg_13",
+  "studios": []
+}

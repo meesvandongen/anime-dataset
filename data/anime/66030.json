@@ -1,0 +1,52 @@
+{
+  "id": 66030,
+  "title": "Ting Feng Zai Er Hou",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1701/162559.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1701/162559l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Beyond the Wind",
+    "ja": "听 风在耳后"
+  },
+  "start_date": "2027-01-08",
+  "end_date": "2027-01-08",
+  "synopsis": "An accidental collision on the rink pushed Lin Nian’s best friend, Jiang Chuan, toward the abrupt end of his professional career—leaving Lin Nian burdened by both deep-seated guilt and intense public scrutiny. Seeking a fresh start, he left the south and enrolled at Jichun Guanghua College, finding himself amidst the snowy landscapes of the north. Transitioning from short-track speed skating to cross-country skiing, Lin Nian had to return to square one, learning from scratch how to stand on the snow. \n\nThere, he crossed paths with the vibrant and spirited Zhou Ye, the steady and reliable Su He, and Han Dong—a young man whose sharp tongue masks a soft heart. Through the grind of daily training and life together, these four youths, each with a distinct personality, gradually became one another’s most cherished teammates. Yet, the shadows of the past refused to fade, and the regrets of yesterday remained unresolved. As old ties intertwine with new companionships, and as life’s challenges—extending far beyond the simple binary of winning or losing—begin to emerge, will Lin Nian be able to let go of his inner turmoil and rediscover his own path forward?\n\n(Source: Douban, translated)",
+  "popularity": 31103,
+  "num_list_users": 25,
+  "num_scoring_users": 0,
+  "nsfw": "white",
+  "created_at": "2026-12-31T09:31:50+00:00",
+  "updated_at": "2026-12-31T17:56:04+00:00",
+  "media_type": "movie",
+  "status": "not_yet_aired",
+  "genres": [
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    },
+    {
+      "id": 30,
+      "name": "Sports"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2027,
+    "season": "winter"
+  },
+  "source": "original",
+  "average_episode_duration": 0,
+  "rating": "pg_13",
+  "studios": [
+    {
+      "id": 2660,
+      "name": "UKA"
+    }
+  ]
+}

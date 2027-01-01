@@ -1,26 +1,28 @@
 {
   "id": 61953,
-  "title": "Zhao Lin de Tanxian Riji 2",
+  "title": "Zhao Lin de Tanxian Riji II",
   "main_picture": {
     "medium": "https://cdn.myanimelist.net/images/anime/1714/150848.jpg",
     "large": "https://cdn.myanimelist.net/images/anime/1714/150848l.jpg"
   },
   "alternative_titles": {
-    "synonyms": [],
+    "synonyms": [
+      "Zhao Lin de Tanxian Riji 2nd Season"
+    ],
     "en": "",
     "ja": "赵琳的探险日记Ⅱ"
   },
   "start_date": "2025-07-10",
   "end_date": "2025-07-12",
-  "synopsis": "",
-  "rank": 23017,
-  "popularity": 26624,
+  "synopsis": "Second season of Zhao Lin de Tanxian Riji.",
+  "rank": 23053,
+  "popularity": 26665,
   "num_list_users": 140,
   "num_scoring_users": 16,
   "nsfw": "white",
   "created_at": "2025-07-01T19:12:44+00:00",
-  "updated_at": "2025-07-13T07:15:33+00:00",
-  "media_type": "ona",
+  "updated_at": "2026-12-30T21:01:26+00:00",
+  "media_type": "tv",
   "status": "finished_airing",
   "genres": [
     {
@@ -41,7 +43,7 @@
     "year": 2025,
     "season": "summer"
   },
-  "source": "other",
+  "source": "original",
   "average_episode_duration": 780,
   "rating": "pg",
   "studios": [

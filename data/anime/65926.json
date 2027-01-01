@@ -13,10 +13,10 @@
   "start_date": "2025-11-08",
   "end_date": "2026-02-07",
   "synopsis": "",
-  "rank": 20693,
-  "popularity": 31086,
-  "num_list_users": 0,
-  "num_scoring_users": 0,
+  "rank": 20725,
+  "popularity": 31130,
+  "num_list_users": 22,
+  "num_scoring_users": 2,
   "nsfw": "white",
   "created_at": "2026-12-25T16:15:19+00:00",
   "updated_at": "2026-12-26T09:10:16+00:00",
@@ -33,6 +33,10 @@
     }
   ],
   "num_episodes": 12,
+  "start_season": {
+    "year": 2025,
+    "season": "fall"
+  },
   "source": "original",
   "average_episode_duration": 680,
   "rating": "pg",

@@ -1,0 +1,50 @@
+{
+  "id": 65977,
+  "title": "Ke Long Zhan Ji",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1317/162484.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1317/162484l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "슈퍼 텐"
+    ],
+    "en": "Super10",
+    "ja": "钶龙战记"
+  },
+  "start_date": "2021-09-30",
+  "end_date": "2021-10",
+  "synopsis": "",
+  "rank": 18407,
+  "popularity": 31143,
+  "num_list_users": 20,
+  "num_scoring_users": 3,
+  "nsfw": "white",
+  "created_at": "2026-12-27T13:33:42+00:00",
+  "updated_at": "2026-12-28T10:32:33+00:00",
+  "media_type": "tv",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 15,
+      "name": "Kids"
+    },
+    {
+      "id": 18,
+      "name": "Mecha"
+    },
+    {
+      "id": 24,
+      "name": "Sci-Fi"
+    }
+  ],
+  "num_episodes": 26,
+  "start_season": {
+    "year": 2021,
+    "season": "fall"
+  },
+  "source": "original",
+  "average_episode_duration": 800,
+  "rating": "pg",
+  "studios": []
+}

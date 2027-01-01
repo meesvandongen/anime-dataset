@@ -13,10 +13,10 @@
   "start_date": "2023-05-10",
   "synopsis": "Animated shorts for the game Honkai: Star Rail.",
   "mean": 7.85,
-  "rank": 1062,
-  "popularity": 9836,
-  "num_list_users": 5027,
-  "num_scoring_users": 2061,
+  "rank": 1064,
+  "popularity": 9849,
+  "num_list_users": 5020,
+  "num_scoring_users": 2049,
   "nsfw": "white",
   "created_at": "2026-09-14T23:52:25+00:00",
   "updated_at": "2026-12-19T18:26:14+00:00",
@@ -60,6 +60,10 @@
     {
       "id": 2563,
       "name": "Studio Tumble"
+    },
+    {
+      "id": 3445,
+      "name": "FLiiiP Design"
     }
   ]
 }

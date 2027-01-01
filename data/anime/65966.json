@@ -1,0 +1,43 @@
+{
+  "id": 65966,
+  "title": "Minna~!",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1079/162468.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1079/162468l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "MINNA~!"
+  },
+  "start_date": "2026-12-26",
+  "end_date": "2026-12-26",
+  "synopsis": "Music video for the song Minna~! by Suou Patra.",
+  "popularity": 30814,
+  "num_list_users": 53,
+  "num_scoring_users": 33,
+  "nsfw": "white",
+  "created_at": "2026-12-26T20:49:56+00:00",
+  "updated_at": "2026-12-27T08:35:26+00:00",
+  "media_type": "music",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 19,
+      "name": "Music"
+    },
+    {
+      "id": 79,
+      "name": "Video Game"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2026,
+    "season": "fall"
+  },
+  "source": "original",
+  "average_episode_duration": 176,
+  "rating": "g",
+  "studios": []
+}

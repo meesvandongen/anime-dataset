@@ -1,0 +1,47 @@
+{
+  "id": 65993,
+  "title": "Bingxue Tongxing Xiang Weilai",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/1580/162502.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1580/162502l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "",
+    "ja": "冰雪同行向未来"
+  },
+  "start_date": "2021-12-26",
+  "end_date": "2021-12-26",
+  "synopsis": "A promotional video made for the Beijing Winter Olympics.",
+  "popularity": 30610,
+  "num_list_users": 71,
+  "num_scoring_users": 25,
+  "nsfw": "white",
+  "created_at": "2026-12-28T08:15:08+00:00",
+  "updated_at": "2026-12-28T11:43:54+00:00",
+  "media_type": "cm",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 30,
+      "name": "Sports"
+    }
+  ],
+  "num_episodes": 1,
+  "start_season": {
+    "year": 2021,
+    "season": "fall"
+  },
+  "source": "other",
+  "average_episode_duration": 86,
+  "rating": "g",
+  "studios": []
+}

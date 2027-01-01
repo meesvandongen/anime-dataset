@@ -6,22 +6,25 @@
     "large": "https://cdn.myanimelist.net/images/anime/1958/160505l.jpg"
   },
   "alternative_titles": {
-    "synonyms": [],
+    "synonyms": [
+      "My Girlfriend's Friend Mini Anime Theater"
+    ],
     "en": "",
     "ja": "彼女の友達 ミニアニメ劇場"
   },
   "start_date": "2026-10-18",
+  "end_date": "2026-12-21",
   "synopsis": "A weekly mini anime shown with each episode of Kanojo no Tomodachi exclusively on the AT-X broadcast of the TV anime and online on OceanVeil and Abema.",
-  "mean": 5.37,
-  "rank": 14002,
-  "popularity": 15821,
-  "num_list_users": 987,
-  "num_scoring_users": 301,
+  "mean": 5.33,
+  "rank": 14127,
+  "popularity": 15499,
+  "num_list_users": 1076,
+  "num_scoring_users": 377,
   "nsfw": "white",
   "created_at": "2026-10-11T11:06:25+00:00",
-  "updated_at": "2026-10-11T12:13:40+00:00",
+  "updated_at": "2026-12-28T00:41:50+00:00",
   "media_type": "tv",
-  "status": "currently_airing",
+  "status": "finished_airing",
   "genres": [
     {
       "id": 4,
